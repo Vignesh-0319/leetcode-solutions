@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
 | [0044-wildcard-matching](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0044-wildcard-matching) |
 | [0071-simplify-path](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0071-simplify-path) |
+| [0072-edit-distance](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0072-edit-distance) |
 | [0125-valid-palindrome](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0205-isomorphic-strings) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0064-minimum-path-sum) |
+| [0072-edit-distance](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0072-edit-distance) |
 | [0120-triangle](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0120-triangle) |
 | [0213-house-robber-ii](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0213-house-robber-ii) |
 | [0322-coin-change](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0322-coin-change) |
