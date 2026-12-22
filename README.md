@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2104-sum-of-subarray-ranges](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -200,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0567-permutation-in-string](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0575-distribute-candies](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0575-distribute-candies) |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -504,4 +506,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Segment Tree
+|  |
+| ------- |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 <!---LeetCode Topics End-->
