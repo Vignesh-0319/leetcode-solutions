@@ -160,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0062-unique-paths) |
 | [0231-power-of-two](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0486-predict-the-winner](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0486-predict-the-winner) |
+| [0672-bulb-switcher-ii](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0877-stone-game) |
 | [1103-distribute-candies-to-people](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/1103-distribute-candies-to-people) |
 | [1406-stone-game-iii](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/1406-stone-game-iii) |
@@ -345,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0029-divide-two-integers) |
 | [0136-single-number](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0231-power-of-two) |
+| [0672-bulb-switcher-ii](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Minimax
@@ -405,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0101-symmetric-tree](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0101-symmetric-tree) |
 | [0322-coin-change](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0322-coin-change) |
+| [0672-bulb-switcher-ii](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -462,6 +465,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0101-symmetric-tree](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0101-symmetric-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0543-diameter-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/0672-bulb-switcher-ii) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Vignesh-0319/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 ## Binary Tree
 |  |
