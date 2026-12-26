@@ -1,0 +1,1 @@
+class Solution { public boolean uniformArray(int[] nums1) { int o=Integer.MAX_VALUE; for(int x:nums1)if((x&1)==1)o=Math.min(o,x); if(o==Integer.MAX_VALUE)return true; for(int x:nums1)if((x&1)==0&&x<o)return false; return true; } }
